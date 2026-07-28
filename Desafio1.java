@@ -40,6 +40,8 @@ public class Desafio1 {
         System.out.println("O Produto dos valores é " + produto + "!!");
 
         System.out.println("Fim do Programa!!!");
+
+        entrada.close();
     }
     
 }
